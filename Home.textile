@@ -1,6 +1,6 @@
 Welcome to the info wiki!
 
-* Como Colocar Wamp para iniciar junto com windows
+* Como Colocar Wamp para iniciar junto com windows 
   - Clique em Iniciar, digite: services.msc e aperte "Enter".
   - Vai abrir uma nova janela, procure nela os serviços de nome: wampapache e wampmysqld .
   - Perceba que na coluna “Tipo de Inicialização”, eles estão como “Manual”.
