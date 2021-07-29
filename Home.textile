@@ -6,3 +6,6 @@ Welcome to the info wiki!
   - Perceba que na coluna “Tipo de Inicialização”, eles estão como “Manual”.
   - Clique com botão direito em um deles, e selecione “Propriedades”.
   - Mude “Tipo de Inicialização” para “Automático” e clique “OK”.
+
+* Criando hosts virtuais no WAMP
+  - http://localhost/add_vhost.php
